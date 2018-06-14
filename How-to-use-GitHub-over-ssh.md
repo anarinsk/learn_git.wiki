@@ -64,6 +64,9 @@ ssh -T git@github.com
 
 ## How to use 
 
+`https:\\`로 시작하는 대목을 `git@github.com:anarinsk/REPOSITORY`로 바꿔주면 되겠다. 
+
 ```{}
 git clone git@github.com:anarinsk/REPOSITORY
 ```
+
