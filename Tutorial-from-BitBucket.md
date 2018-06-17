@@ -41,6 +41,7 @@ git clone -branch new_feature git://remoterepository.git
 ## `git commit` 
 ## `git diff` 
 ## `git stash` 
+## `.gitignore`
 
 # Inspecting 
 
