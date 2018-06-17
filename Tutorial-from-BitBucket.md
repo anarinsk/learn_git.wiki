@@ -37,6 +37,11 @@ git clone -branch new_feature git://remoterepository.git
 
 # Saving 
 
+## `git add` 
+## `git commit` 
+## `git diff` 
+## `git stash` 
+
 # Inspecting 
 
 # Undo 
