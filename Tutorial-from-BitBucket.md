@@ -69,6 +69,41 @@ git checkout -b new_branch_without_crazy_commit
 
 이렇게 되면 쳌아웃하게 된 커밋은 사라진다. 그리고 당연히 이 커밋 하위에 붙어 있던 커밋들도 없어지게 된다. 
 
+## `git clean`
+
+untracked files을 지우는 명령어이다. untracked files이란 작업 리포에서 생성되거나 수정되었으나 아직 `git add` 명령을 통해서 스테이징되지 않은 파일을 의미한다. 
+
+```{git}
+git clean
+```
+
+안전상 이 명령어는 듣지 않는다. 
+
+```{git}
+git clean -n
+git clean -f
+```
+
+"dry run" 옵션이다. 실제 지우지는 않고 어떤게 지워지는지 확인한다. `-f`는 실제로 지운다. 
+
+```{git}
+git clean -df 
+```
+
+`-d` 온셥은 미추적 디렉토리까지 날리라는 이야기 
+
+```{git}
+git clean -xf 
+```
+
+ignore 처리된 파일을 지우라는 이야기 
+
+```{git}
+git clean -di
+```
+
+인터렉티브하게 지우라는 이야기다. 
+
 ## `git revert`
 ## `git reset`
 
