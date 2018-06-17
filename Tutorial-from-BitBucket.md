@@ -45,7 +45,32 @@ git clone -branch new_feature git://remoterepository.git
 
 # Inspecting 
 
+## `git status`
+## `git tag`
+## `git blame`
+
 # Undo 
+
+## `git checkout`
+
+```{git}
+git checkout a1e8fb5
+git checkout master
+```
+
+기본적으로 체크아웃은 커밋포인트 혹은 브랜치로 이동해 나가는 것을 의미한다. 
+만일 대상으로 파일이 온다면 해당 파일의 스테이징을 취소하는 것이다. 
+
+`master`를 제외하면 쳌아웃을 하게 되면 "detached HEAD" 상태가 된다. 즉, HEAD가 떨어져 나간 상태로서 이 상태에서 저장된 것이나 commit된 것을 별도로 고립되고 git이 다시 시작할 때 gc(garbage collector)에 의해 회수되어 사라잔다. 그래서 이 이후부터 작업을 하고 싶다면 반드시 새로운 브랜치를 열어여 한다. 
+
+```{git}
+git checkout -b new_branch_without_crazy_commit
+``` 
+
+이렇게 되면 쳌아웃하게 된 커밋은 사라진다. 그리고 당연히 이 커밋 하위에 붙어 있던 커밋들도 없어지게 된다. 
+
+## `git revert`
+## `git reset`
 
 # Rewrite History 
 
