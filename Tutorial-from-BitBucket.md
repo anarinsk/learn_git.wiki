@@ -90,7 +90,7 @@ git clean -f
 git clean -df 
 ```
 
-`-d` 온셥은 미추적 디렉토리까지 날리라는 이야기 
+`-d` 옵셥은 미추적 디렉토리까지 날리라는 이야기 
 
 ```{git}
 git clean -xf 
@@ -105,6 +105,19 @@ git clean -di
 인터렉티브하게 지우라는 이야기다. 
 
 ## `git revert`
+
+그림으로 한마디로 설명하면 다음과 같다. 
+
+![](https://www.atlassian.com/dam/jcr:b6fcf82b-5b15-4569-8f4f-a76454f9ca5b/03%20(7).svg)
+
+즉, 바로 전 커밋을 앞으로 끌고 와서 새 커밋으로 만드는 것을 의미한다. 
+
+```{git}
+git revert HEAD
+```
+
+`reset`과 유사하지만 몇 가지 장점을 지니고 있다. 
+
 ## `git reset`
 
 # Rewrite History 
