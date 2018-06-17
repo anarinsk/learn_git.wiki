@@ -110,10 +110,10 @@ git clean -di
 
 ![](https://www.atlassian.com/dam/jcr:b6fcf82b-5b15-4569-8f4f-a76454f9ca5b/03%20(7).svg)
 
-즉, 바로 전 커밋을 앞으로 끌고 와서 새 커밋으로 만드는 것을 의미한다. 
+즉, 이전 커밋(`~x`)을 맨 앞으로 끌고 와서 새 커밋으로 만드는 것을 의미한다. 
 
 ```{git}
-git revert HEAD
+git revert HEAD~x
 ```
 
 `reset`과 유사하지만 몇 가지 장점을 지니고 있다. 
