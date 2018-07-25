@@ -1,8 +1,10 @@
 [https://help.github.com/articles/connecting-to-github-with-ssh/](https://help.github.com/articles/connecting-to-github-with-ssh/)
 
-# macOS 
+# macOS, ubuntu  
 
 ## rsa 키를 생성한다. 
+
+* rsa키는 계정과 따라다닌다. 즉 linux에서 계정에 대해서 발급된다. 
 
 ```{}
 ls -al ~/.ssh
