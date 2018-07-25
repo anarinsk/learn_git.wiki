@@ -16,6 +16,7 @@ ls -al ~/.ssh
 ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
 ```
 
+일단 위의 명령어를 실행하면 `~/.ssh`를 생성해준다. 그러니 미리 디렉토리를 생성할 필요는 없다. 
 계속 엔터를 쳐준다. 
 
 ## ssh 키를 ssh 에이전트에 넣어준다. 
