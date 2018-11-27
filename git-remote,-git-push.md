@@ -1,4 +1,5 @@
 # Remote
+[LINK](https://help.github.com/articles/adding-a-remote/)
 
 원격 저장소를 관리하는 명령어
 
