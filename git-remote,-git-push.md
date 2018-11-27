@@ -1,0 +1,20 @@
+원격 저장소를 관리하는 명령어. 
+
+- `git remote -v`: 현재 깃에 저장된 원격저장소 조회 
+- `git remote add origin https://EXAMPLE.com`: remote 저장소로 origin이라는 이름의 저장소를 추가하며 주소는 https:이하 
+- `git remote remove origin`: origin 원격 저장소를 삭제한다. 
+
+
+# Push 
+[LINK](https://help.github.com/articles/pushing-to-a-remote/)
+
+- 기본 문법
+
+```cmd
+git push  <REMOTENAME> <BRANCHNAME> 
+```
+
+- `git push origin master`: 현재 작업중인 git의 master branch를 origin이라는 저장소로 푸시한다. 
+- `git push -u origin master`: -u 플래그는 `--set-upstream`의 약자. 이는 origin master를 기본 remote, branch의 대응쌍으로 두라는 이야기다. 
+
+
