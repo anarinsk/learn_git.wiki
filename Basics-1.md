@@ -24,6 +24,9 @@ git remote add origin https://github.com/anarinsk/YOUR_GIT.git
 git push -u origin master
 ```
 
+- echo는 " " 내용을 README.md 파일로 심어주는 역할이다. 
+- git remote 계열의 명령어들은 좀 익혀두면 좋다. 
+
 간편한 push, pull 작업을 위해서는 `git config --global push.default simple`
 
 ### github id/pw 관리 
