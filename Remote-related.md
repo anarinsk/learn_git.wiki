@@ -14,7 +14,24 @@ Remote와 관련된 명령어들을 한번 정리해보자.
 
 # Remote &rarr; Branch 
 
-- a 
+Remote에서 local branch로 끌어오는 것과 관련된 명령어들 
+
+## clone 
+
+원격 리포를 통채로 당겨온다. 
+
+```cmd 
+git clone https://github.com/USERNAME/REPOSITORY.git
+```
+
+- Markup : repo 생성
+
+
+## fetch 
+
+## merge 
+
+## pull 
 
 # Push 
 [LINK](https://help.github.com/articles/pushing-to-a-remote/)
