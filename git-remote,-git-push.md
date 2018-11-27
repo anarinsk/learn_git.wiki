@@ -11,7 +11,7 @@
 # Push 
 [LINK](https://help.github.com/articles/pushing-to-a-remote/)
 
-- 기본 문법
+로컬 브랜치에 스테이징된 내용을 원격 저장소로 밀어내는 명령어 
 
 ```cmd
 git push  <REMOTENAME> <BRANCHNAME> 
