@@ -24,7 +24,7 @@ Remote에서 local branch로 끌어오는 것과 관련된 명령어들
 git clone https://github.com/USERNAME/REPOSITORY.git
 ```
 
-- Markup : repo 생성
+- <kbd>repo</kbd> 생성
 
 
 ## fetch 
