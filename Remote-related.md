@@ -1,4 +1,8 @@
-# Remote
+Remote와 관련된 명령어들을 한번 정리해보자. 
+
+# Remote location 
+
+## remote
 [LINK](https://help.github.com/articles/adding-a-remote/)
 
 원격 저장소를 관리하는 명령어
@@ -7,6 +11,10 @@
 - `git remote add origin https://EXAMPLE.com`: remote 저장소로 origin이라는 이름의 저장소를 추가하며 주소는 https:이하 
 - `git remote remove origin`: origin 원격 저장소를 삭제한다. 
 
+
+# Remote &rarr; Branch 
+
+- a 
 
 # Push 
 [LINK](https://help.github.com/articles/pushing-to-a-remote/)
