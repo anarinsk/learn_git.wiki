@@ -9,7 +9,7 @@ http://webclub.tistory.com/317
 ![](https://git-scm.com/figures/18333fig0106-tn.png) 
 ![](https://t1.daumcdn.net/cfile/tistory/2171D43E56ADC9F018) 
 
-## working directory : <kbd>local files</kbd> 
+## working directory(wd) : <kbd>local files</kbd> 
 - 로컬 파일들로 구성된 작업 공간  
 
 ### File status 
@@ -26,6 +26,11 @@ http://webclub.tistory.com/317
 
 처음에 클론했을 경우 모든 파일은 tracked + unmodifed 상태 
 
+# Walk-through by git command 
+
+## status 
+- 현재 wd의 상태를 파악한다. 
+
 ```cmd
 > git status
 On branch master
@@ -35,3 +40,13 @@ git status On branch master nothing to commit, working directory clean
 - 현재 <kbd>master</kbd> 브랜치에 있다. 
 - 이 브랜치에 현재 커밋할 내용이 없고(즉 스테이징된 내용이 없고), 워킹 디렉토리에서도 변경된 것이 없다. 
 
+## add 
+- wd &rarr; index. Make selected files to be staged. 
+- `git status`로 확인해보면 다음과 같다. 
+
+```cmd
+> git add README
+git status 
+On branch master Changes to be committed: 
+  (use "git reset HEAD ..." to unstage) new file: README
+```
