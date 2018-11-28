@@ -34,7 +34,7 @@ http://webclub.tistory.com/317
 ```cmd
 > git status
 On branch master
-git status On branch master nothing to commit, working directory clean
+On branch master nothing to commit, working directory clean
 ```
 
 - 현재 <kbd>master</kbd> 브랜치에 있다. 
