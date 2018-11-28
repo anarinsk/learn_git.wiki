@@ -18,14 +18,17 @@ Remote에서 local branch로 끌어오는 것과 관련된 명령어들
 
 ## clone 
 
-원격 리포를 통채로 당겨온다. 
+원격 리포를 통채로 당겨온다. 여러가지 작업을 동시에 수행한다. 
 
 ```cmd 
 git clone https://github.com/USERNAME/REPOSITORY.git
 ```
 
-- <kbd>repo</kbd> 생성
-
+- <kbd>repo</kbd> 이름의 하위 디렉토리 생성 
+- git repo initializing 
+- <kbd>origin</kbd>이라는 이름으로 원격 저장소 생성 
+- 해당 원격 저장소 내용 다운로드 
+- 다운받은 로컬의 branch이름은 <kbd>master</kbd>로 checkout 
 
 ## fetch 
 
