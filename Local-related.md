@@ -11,6 +11,12 @@ http://webclub.tistory.com/317
 
 ## working directory : <kbd>local files</kbd> 
 - 로컬 파일들로 구성된 작업 공간  
+
+### File status 
+1.  <kbd>tracked</kbd>
+  - unmodified, modified, staged
+2. <kbd>untracked</kbd>
+
 ## staging area : <kbd>index</kbd> 
 - 워킹 디렉토리의 수정 사항 중에서 나중에 커밋을 위해서 빼둘 파일들을 지정 
 - 명령어: `add`
@@ -18,6 +24,14 @@ http://webclub.tistory.com/317
 - staging area의 내용을 실제로 로컬 파일로 확정하는 최종 확정본을 의미 
 - 명령어: `commit`
 
+처음에 클론했을 경우 모든 파일은 tracked + unmodifed 상태 
 
+```cmd
+> git status
+On branch master
+git status On branch master nothing to commit, working directory clean
+```
 
+- 현재 <kbd>master</kbd> 브랜치에 있다. 
+- 이 브랜치에 현재 커밋할 내용이 없고(즉 스테이징된 내용이 없고), 워킹 디렉토리에서도 변경된 것이 없다. 
 
