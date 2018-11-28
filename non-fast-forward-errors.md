@@ -13,4 +13,3 @@ git merge origin YOUR_BRANCH_NAME
 ```cmd 
 git pull origin YOUR_BRANCH_NAME
 ```
-
