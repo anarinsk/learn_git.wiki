@@ -1,5 +1,8 @@
-Source 
-http://webclub.tistory.com/317
+# Source 
+- http://webclub.tistory.com/317
+- http://ryujek.tistory.com/entry/Git-%EB%AA%85%EB%A0%B9%EC%96%B4
+
+# Meta 
 
 - 여기서 로컬이란 내 컴퓨터의 저장소를 의미한다. 
 - 버전 관리를 위해서는 로컬에서부터 이를 위한 작업 및 단계 정의가 필요하다. 
@@ -113,5 +116,67 @@ git commit --amend
 
 - 이렇게 되면 모두 하나의 커밋으로 취급된다. 두번째 커밋은 첫번째 커밋을 덮어쓰게 된다. 
 
-## <kbd>index</kbd> &rarr; <kbd>wd</kbd>: amend 
+## <kbd>index</kbd> &rarr; <kbd>wd</kbd>: reset HEAD
+
+> 예를 들어 파일을 두 개 수정하고서 따로따로 커밋하려고 했지만, 실수로 git add * 라고 실행해 버렸다면 두 파일 모두 Staging Area에 들어가 있을 것입니다. 
+
+- `git status`를 치면 필요한 명령어를 보여준다. 
+
+```cmd 
+git add . 
+git status 
+On branch master Changes to be committed: 
+  (use "git reset HEAD ..." to unstage) 
+
+  modified: README.txt 
+  modified: benchmarks.rb
+```
+
+```cmd 
+git reset HEAD benchmarks.rb 
+Unstaged changes after reset: 
+M benchmarks.rb
+```
+- benchmarks.rb를 다시 index에서 꺼내서 working directory로 던진다. 즉, unstage 
+- 확인을 위해서 `git status`를 다시 때려본다. 
+
+```cmd
+git status 
+On branch master 
+Changes to be committed: 
+  (use "git reset HEAD ..." to unstage) 
+
+    modified: README.txt 
+
+Changes not staged for commit: 
+  (use "git add ..." to update what will be committed) 
+  (use "git checkout -- ..." to discard changes in working directory) 
+    modified: benchmarks.rb
+```
+
+## <kbd>wd</kbd> &rarr; recently committed: checkout 
+
+<kbd>wd</kbd>에서 작업하던 내용이 마음에 안 든다. 그래서 다시 원래 초기 상태로 돌아가고 싶을 때, 역시 `git status`를 때려본다. 
+
+```cmd
+Changes not staged for commit: 
+  (use "git add ..." to update what will be committed) 
+  (use "git checkout -- ..." to discard changes in working directory) 
+
+    modified: benchmarks.rb
+```
+
+```cmd 
+git checkout -- benchmarks.rb 
+
+git status 
+On branch master 
+Changes to be committed: 
+  (use "git reset HEAD ..." to unstage) 
+
+    modified: README.txt
+```
+
+- 이는 위험한 명령이기도 하다. 이렇게 해 두면, 수정 이전의 파일로 덮어쓴 셈이고, 따라서 수정 버전으로 돌아갈 수가 없다. 
+- commit된 내용은 복원이 가능하지만 그렇지 않은 내용에 대해서는 복원이 불가능한 셈이다. 
 
