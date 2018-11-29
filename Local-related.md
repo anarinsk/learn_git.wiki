@@ -97,10 +97,9 @@ git commit -am "변경된 메시지 내용을 입력"
 
 # Undo 
 - 일종의 되돌리기(undo)개념이다. 
-- 되돌리기를 되돌릴 수는 없으니 이 점은 유의해야 한다. 
-- 되돌리기도 여러 스테이지에서 가능하다. 
+- git에서 commit한 것은 언제든지 되돌릴 수 있다. 하지만 commit하지 않은 것은 되돌릴 수 없다. 
 
-## amend 
+## <kbd>HEAD</kbd> &rarr; <kbd>index</kbd>: amend 
 - 얘는 <kbd>HEAD</kbd> 즉 committed files에 대해서 수행하는 작업이다. 
 - 즉, <kbd>HEAD</kbd> &rarr; <kbd>index</kbd> 내린다. 
 - 만일 마지막으로 커밋한 후 수정한 것이 없다면 메시지만 수정하면 된다. 
@@ -114,4 +113,5 @@ git commit --amend
 
 - 이렇게 되면 모두 하나의 커밋으로 취급된다. 두번째 커밋은 첫번째 커밋을 덮어쓰게 된다. 
 
+## <kbd>index</kbd> &rarr; <kbd>wd</kbd>: amend 
 
