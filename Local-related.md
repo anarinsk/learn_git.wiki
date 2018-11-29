@@ -1,6 +1,7 @@
 # Source 
 - http://webclub.tistory.com/317
 - http://ryujek.tistory.com/entry/Git-%EB%AA%85%EB%A0%B9%EC%96%B4
+- [Stash](http://wit.nts-corp.com/2014/03/25/1153)
 
 # Meta 
 
@@ -179,4 +180,6 @@ Changes to be committed:
 
 - 이는 위험한 명령이기도 하다. 이렇게 해 두면, 수정 이전의 파일로 덮어쓴 셈이고, 따라서 수정 버전으로 돌아갈 수가 없다. 
 - commit된 내용은 복원이 가능하지만 그렇지 않은 내용에 대해서는 복원이 불가능한 셈이다. 
+
+# Stash
 
