@@ -94,3 +94,24 @@ git commit -am "변경된 메시지 내용을 입력"
 - origin 이라는 이름의 remote repo로 master 브랜치의 내용을 밀어내라는 이야기 
 - `-u` 옵션은 remote repo의 내용을 업데이트한 후에 push를 하라는 이야기 
 - 저장소를 사용한 사람이 여러 명일 경우, 혹은 1명이 여러 머신을 오가며 작업할 경우 다른 사람이 push를 한 이후에는 내가 push할 수 없다. 왜냐하면 스냅샷의 내용이 달라서 완결성을 보증할 수 없기 때문이다. 이 경우 다른 사람의 작업을 가져와서 merge한 후에 push할 수 있다. 
+
+# Undo 
+- 일종의 되돌리기(undo)개념이다. 
+- 되돌리기를 되돌릴 수는 없으니 이 점은 유의해야 한다. 
+- 되돌리기도 여러 스테이지에서 가능하다. 
+
+## amend 
+- 얘는 <kbd>HEAD</kbd> 즉 committed files에 대해서 수행하는 작업이다. 
+- 즉, <kbd>HEAD</kbd> &rarr; <kbd>index</kbd> 내린다. 
+- 만일 마지막으로 커밋한 후 수정한 것이 없다면 메시지만 수정하면 된다. 
+- 커밋을 했는데 스테이지를 못한 파일이 있다면 이 명령어를 쓰면 된다. 
+
+```cmd
+git commit -m 'initial commit' 
+git add forgotten_file 
+git commit --amend
+```
+
+- 이렇게 되면 모두 하나의 커밋으로 취급된다. 두번째 커밋은 첫번째 커밋을 덮어쓰게 된다. 
+
+
