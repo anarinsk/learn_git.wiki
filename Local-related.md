@@ -67,4 +67,6 @@ git commit -am "변경된 메시지 내용을 입력"
 ## rm 
 - <kbd>index</kbd> &rarr; <kbd>wd</kbd> 
 - wd의 파일도 지워진다!
+- 만일 `rm`으로 지우지 않고 그냥 폴더, 디렉토리에서 지웠다면? 
+  - `git status`로 확인해보면, 이 경우는 unstaged 상태가 된다. 즉, <kbd>index</kbd>에 올라가지 않는 파일이 삭제되어 버린 것이다. 따라서 제대로 commit을 진행하려면 indexing이 되어야 한다. 
 
