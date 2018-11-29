@@ -70,3 +70,27 @@ git commit -am "변경된 메시지 내용을 입력"
 - 만일 `rm`으로 지우지 않고 그냥 폴더, 디렉토리에서 지웠다면? 
   - `git status`로 확인해보면, 이 경우는 unstaged 상태가 된다. 즉, <kbd>index</kbd>에 올라가지 않는 파일이 삭제되어 버린 것이다. 따라서 제대로 commit을 진행하려면 indexing이 되어야 한다. 
 
+### cached 
+- 해당 파일을 staging area에서만 제거하고 워킹 디렉토리에 그대로 남겨두고 싶다면? 
+- 이는 `.gitignore`에 파일을 추가하는 것을 빼먹었거나 불필요한 대용량 파일들을 실수로 추가했을 때 사용할 수 있다. `--cached` 옵션을 사용하면 된다. 
+
+```cmd 
+> git rm --cached readme.txt
+> git rm log/\*.log
+> git rm \*~
+```
+
+- <kbd>index</kbd>에서 readme.txt 파일을 <kbd>index</kbd>에서 제거한다. 
+- <kbd>index</kbd>에서 `log/` 디렉토리의 `*.log` 파일들을 제거한다. 
+- ~로 끝다는 파일들을 제거한다. 
+
+## push 
+- <kbd>HEAD</kbd>에 마지막으로 commit된 사항을 remote git repo에 저장한다는 의미
+
+```cmd 
+> git push - u origin master
+```
+
+- origin 이라는 이름의 remote repo로 master 브랜치의 내용을 밀어내라는 이야기 
+- `-u` 옵션은 remote repo의 내용을 업데이트한 후에 push를 하라는 이야기 
+- 저장소를 사용한 사람이 여러 명일 경우, 혹은 1명이 여러 머신을 오가며 작업할 경우 다른 사람이 push를 한 이후에는 내가 push할 수 없다. 왜냐하면 스냅샷의 내용이 달라서 완결성을 보증할 수 없기 때문이다. 이 경우 다른 사람의 작업을 가져와서 merge한 후에 push할 수 있다. 
