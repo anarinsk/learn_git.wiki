@@ -9,6 +9,7 @@
 # Frequently used command 
 
 - [My command](https://github.com/anarinsk/learn_git/wiki/My-command)
+- [Model direc structure](https://github.com/anarinsk/learn_git/wiki/Directory-Structure)
 
 # Tips 
 
@@ -17,4 +18,9 @@
 
 # Trouble shooting 
 
-- []()
+- [non-fast-forward-errors](https://github.com/anarinsk/learn_git/wiki/non-fast-forward-errors)
+
+# Obsolete
+
+- [Basics 1](https://github.com/anarinsk/learn_git/wiki/Basics-1)
+- [Tutorial from BitBucket](https://github.com/anarinsk/learn_git/wiki/Tutorial-from-BitBucket)
