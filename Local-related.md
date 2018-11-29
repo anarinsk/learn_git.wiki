@@ -50,3 +50,21 @@ git status
 On branch master Changes to be committed: 
   (use "git reset HEAD ..." to unstage) new file: README
 ```
+
+## commit 
+- index &rarr; HEAD. Make files in the index to be committed 
+
+```cmd 
+git commit -m "변경된 메시지 내용을 입력"
+```
+
+- add & commit 
+
+```cmd 
+git commit -am "변경된 메시지 내용을 입력"
+```
+
+## rm 
+- from index &rarr; wd 
+- wd의 파일도 지워진다!
+
