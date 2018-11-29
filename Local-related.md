@@ -65,6 +65,6 @@ git commit -am "변경된 메시지 내용을 입력"
 ```
 
 ## rm 
-- from index &rarr; wd 
+- <kbd>index</kbd> &rarr; <kbd>wd</kbd> 
 - wd의 파일도 지워진다!
 
