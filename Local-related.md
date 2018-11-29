@@ -9,7 +9,7 @@ http://webclub.tistory.com/317
 ![](https://git-scm.com/figures/18333fig0106-tn.png) 
 ![](https://t1.daumcdn.net/cfile/tistory/2171D43E56ADC9F018) 
 
-## working directory(wd) : <kbd>local files</kbd> 
+## working directory : <kbd>wd</kbd> 
 - 로컬 파일들로 구성된 작업 공간  
 
 ### File status 
@@ -41,7 +41,7 @@ On branch master nothing to commit, working directory clean
 - 이 브랜치에 현재 커밋할 내용이 없고(즉 스테이징된 내용이 없고), 워킹 디렉토리에서도 변경된 것이 없다. 
 
 ## add 
-- wd &rarr; index. Make selected files to be staged. 
+- <kbd>wd</kbd> &rarr; <kbd>index</kbd>. Make selected files to be staged. 
 - `git status`로 확인해보면 다음과 같다. 
 
 ```cmd
@@ -52,7 +52,7 @@ On branch master Changes to be committed:
 ```
 
 ## commit 
-- index &rarr; HEAD. Make files in the index to be committed 
+- <kbd>index</kbd> &rarr; <kbd>HEAD</kbd>. Make files in the index to be committed 
 
 ```cmd 
 git commit -m "변경된 메시지 내용을 입력"
