@@ -5,6 +5,7 @@
 - [Remote related](https://github.com/anarinsk/learn_git/wiki/Remote-related)
 - [Branch](https://github.com/anarinsk/learn_git/wiki/Branch)
 - [Fork](https://github.com/anarinsk/learn_git/wiki/Fork)
+- [F**king good guide](http://marklodato.github.io/visual-git-guide/index-ko.html)
 
 # Frequently used command 
 
