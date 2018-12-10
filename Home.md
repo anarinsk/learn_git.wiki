@@ -16,7 +16,7 @@
 
 - [.gitignore](https://github.com/anarinsk/learn_git/wiki/gitignore)
 - [Github on ssh](https://github.com/anarinsk/learn_git/wiki/How-to-use-GitHub-over-ssh)
-
+- [Shortcut 4 log](https://github.com/anarinsk/learn_git/wiki/Shortcut-4-git-log)
 # Trouble shooting 
 
 - [non-fast-forward-errors](https://github.com/anarinsk/learn_git/wiki/non-fast-forward-errors)
