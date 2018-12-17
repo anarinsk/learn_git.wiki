@@ -27,8 +27,4 @@ git push --set-upstream origin 새브랜치
 
 ## First of all, you sync with remote repo <kbd>master</kbd>
 
-```cmd 
-git clone https://github.com/anarinsk/깃헙리포
-```
-
 [Short and nice guide](https://gist.github.com/fabianmoronzirfas/4023446)
