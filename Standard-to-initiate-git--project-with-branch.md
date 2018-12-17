@@ -25,4 +25,6 @@ git push --set-upstream origin 새브랜치
 
 # If you want to start with github branch 
 
+## First of all, you sync with <kbd>master</kbd>
+
 
