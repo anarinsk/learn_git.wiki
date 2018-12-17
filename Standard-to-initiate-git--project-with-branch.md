@@ -25,6 +25,22 @@ git push --set-upstream origin 새브랜치
 
 # If you want to start with github branch 
 
-## First of all, you sync with remote repo <kbd>master</kbd>
-
 [Short and nice guide](https://gist.github.com/fabianmoronzirfas/4023446)
+
+1. `git clone 깃헙리포`
+2. `cd 로컬리포`
+3. `git branch`
+
+당연히 브랜치는 안 보인다. 추적 가능한 브랜치를 보고 싶다면, 
+
+```cmd
+git branch -a 
+```
+
+```cmd 
+git checkout -b 갖고올브랜치 origin/갖고올브랜치
+```
+
+여기서 `git branch`를 해보면 갖고올브랜치로 체크아웃까지 되어 있다. 
+
+`gitk --all &`을 쳐보자. 
