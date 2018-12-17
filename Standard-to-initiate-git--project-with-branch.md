@@ -25,6 +25,10 @@ git push --set-upstream origin 새브랜치
 
 # If you want to start with github branch 
 
-## First of all, you sync with <kbd>master</kbd>
+## First of all, you sync with remote repo <kbd>master</kbd>
 
+```cmd 
+git clone https://github.com/anarinsk/깃헙리포
+```
 
+[Short and nice guide](https://gist.github.com/fabianmoronzirfas/4023446)
