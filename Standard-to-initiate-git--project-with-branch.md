@@ -41,6 +41,6 @@ git branch -a
 git checkout -b 갖고올브랜치 origin/갖고올브랜치
 ```
 
-여기서 `git branch`를 해보면 갖고올브랜치로 체크아웃까지 되어 있다. 
+여기서 `git branch`를 해보면 <kbd>갖고올브랜치</kbd>로 체크아웃까지 되어 있다. 
 
 `gitk --all &`을 쳐보자. 
