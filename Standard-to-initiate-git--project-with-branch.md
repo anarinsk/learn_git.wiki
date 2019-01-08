@@ -23,6 +23,12 @@
 git push --set-upstream origin 새브랜치 
 ```
 
+- 명령어의 의미를 잘 이해하자. 
+  1. 이 명령어는 upstream origin (현재 깃주소)에 <kbd>리모트 새브랜치</kbd>를 만들라. 
+  2. 현재 <kbd>로컬 브랜치</kbd>를 <kbd>리모트 새브랜치</kbd>로 push하라. 
+
+이 두 가지 작업을 동시에 수행한다. 
+
 # If you want to start with github branch 
 
 [Short and nice guide](https://gist.github.com/fabianmoronzirfas/4023446)
